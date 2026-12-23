@@ -1,0 +1,128 @@
+/* Warehouse Inventory System — clean professional theme.
+   Navy header #0F2A4A, white content, consistent buttons. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  background: #f2f4f7;
+  color: #222;
+}
+a { color: #1f5c99; text-decoration: none; }
+h1 { font-size: 26px; margin: 0 0 18px; color: #0f2a4a; }
+h2 { font-size: 18px; margin: 0 0 12px; color: #0f2a4a; }
+.muted { color: #5a5a5a; font-size: 14px; }
+
+/* ---- layout ---- */
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+.topbar {
+  background: #0f2a4a; color: #fff;
+  display: flex; align-items: center; gap: 24px;
+  padding: 12px 24px; flex-wrap: wrap;
+}
+.brand { color: #fff; font-size: 19px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+.brand-mark {
+  background: #61dafb; color: #0f2a4a; font-weight: 800;
+  width: 34px; height: 34px; border-radius: 8px;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.brand-mark.big { width: 52px; height: 52px; font-size: 26px; border-radius: 12px; }
+.nav { display: flex; gap: 4px; flex-wrap: wrap; }
+.nav a { color: #d5dee8; padding: 8px 12px; border-radius: 6px; font-size: 14.5px; }
+.nav a:hover { background: rgba(255,255,255,.12); color: #fff; }
+.nav a.active { background: #1f5c99; color: #fff; }
+.userbox { margin-left: auto; display: flex; align-items: center; gap: 12px; font-size: 14px; }
+.userbox em { color: #9fb3c8; font-style: normal; }
+.content { flex: 1; max-width: 1240px; width: 100%; margin: 0 auto; padding: 24px; }
+.footer { text-align: center; color: #888; font-size: 13px; padding: 16px; }
+
+/* ---- cards / stats ---- */
+.card {
+  background: #fff; border: 1px solid #e2e6ea; border-radius: 10px;
+  padding: 20px; margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.05);
+}
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 20px; }
+.stat { background: #fff; border: 1px solid #e2e6ea; border-radius: 10px; padding: 18px; }
+.stat-value { font-size: 30px; font-weight: 700; color: #0f2a4a; }
+.stat-label { color: #5a5a5a; font-size: 14px; margin-top: 4px; }
+.stat.danger .stat-value { color: #b42318; }
+.stat.warn .stat-value { color: #b54708; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+
+/* ---- tables ---- */
+.table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.table th { text-align: left; padding: 10px 8px; border-bottom: 2px solid #e2e6ea; color: #0f2a4a; }
+.table td { padding: 10px 8px; border-bottom: 1px solid #eef0f2; vertical-align: middle; }
+.table tr:hover td { background: #f8fafc; }
+.table .total-row td { font-weight: 700; border-top: 2px solid #e2e6ea; }
+.table-scroll { max-height: 420px; overflow-y: auto; }
+.actions { white-space: nowrap; text-align: right; }
+
+/* ---- badges ---- */
+.badge {
+  display: inline-block; padding: 3px 10px; border-radius: 20px;
+  font-size: 12.5px; font-weight: 600;
+}
+.badge.ok { background: #e6f4ea; color: #137333; }
+.badge.warn { background: #fef3c7; color: #92400e; }
+.badge.danger { background: #fdecea; color: #b42318; }
+
+/* ---- forms / filters ---- */
+.form { display: flex; flex-direction: column; gap: 14px; }
+.form label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #333; }
+.form-row { display: flex; gap: 14px; }
+.form-row label { flex: 1; }
+input, select, textarea {
+  font: inherit; font-size: 14.5px; padding: 10px 12px;
+  border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; width: 100%;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid #1f5c99; border-color: #1f5c99; }
+.form-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 4px; }
+.filters { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; align-items: center; }
+.filters input[type="search"] { max-width: 320px; }
+.filters select { width: auto; min-width: 180px; }
+.check { display: flex; align-items: center; gap: 8px; font-size: 14.5px; }
+.check input { width: auto; }
+
+/* ---- buttons ---- */
+.btn {
+  border: none; border-radius: 8px; padding: 10px 18px; font-size: 14.5px;
+  font-weight: 600; cursor: pointer; background: #e2e6ea; color: #222;
+}
+.btn:hover { filter: brightness(.95); }
+.btn:disabled { opacity: .6; cursor: wait; }
+.btn-primary { background: #1f5c99; color: #fff; }
+.btn-light { background: rgba(255,255,255,.16); color: #fff; padding: 8px 14px; }
+.btn-danger { background: #b42318; color: #fff; }
+.btn-ok { background: #137333; color: #fff; }
+.btn-small { padding: 6px 12px; font-size: 13px; margin-left: 6px; }
+.btn-block { width: 100%; }
+.page-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.page-head h1 { margin: 0; }
+
+/* ---- alerts ---- */
+.alert { padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; font-size: 14.5px; }
+.alert.error { background: #fdecea; color: #b42318; border: 1px solid #f5c6cb; }
+.alert.ok { background: #e6f4ea; color: #137333; border: 1px solid #a3d9a5; }
+
+/* ---- modal ---- */
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(15,42,74,.55);
+  display: flex; align-items: center; justify-content: center; z-index: 50; padding: 20px;
+}
+.modal { background: #fff; border-radius: 12px; padding: 24px; width: 100%; max-width: 620px; max-height: 90vh; overflow-y: auto; }
+.modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.modal-head h3 { margin: 0; color: #0f2a4a; }
+.modal-head .btn { background: #e2e6ea; color: #222; padding: 4px 12px; font-size: 18px; }
+
+/* ---- login ---- */
+.login-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0f2a4a; padding: 20px; }
+.login-card { background: #fff; border-radius: 14px; padding: 36px; width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 14px; }
+.login-card h1 { margin: 0; font-size: 24px; }
+.demo-box { background: #f2f4f7; border-radius: 8px; padding: 12px 14px; font-size: 13.5px; line-height: 1.7; color: #444; }
+.demo-box code { background: #e2e6ea; padding: 1px 6px; border-radius: 4px; }
+
+/* ---- reports bar ---- */
+.bar { background: #eef0f2; border-radius: 6px; height: 14px; width: 180px; max-width: 100%; overflow: hidden; }
+.bar-fill { background: #1f5c99; height: 100%; border-radius: 6px; }
